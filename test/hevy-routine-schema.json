@@ -1,0 +1,32 @@
+{
+  "source": "developers.hevy.com/openapi.json, read 2026-12-25",
+  "routine": [
+    "title",
+    "folder_id",
+    "notes",
+    "exercises"
+  ],
+  "exercise": [
+    "exercise_template_id",
+    "superset_id",
+    "rest_seconds",
+    "notes",
+    "pinned_notes",
+    "sets"
+  ],
+  "set": [
+    "type",
+    "weight_kg",
+    "reps",
+    "distance_meters",
+    "duration_seconds",
+    "custom_metric",
+    "rep_range"
+  ],
+  "setTypes": [
+    "warmup",
+    "normal",
+    "failure",
+    "dropset"
+  ]
+}

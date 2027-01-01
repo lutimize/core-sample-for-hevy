@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Core Sample for Hevy</title>
+    <meta name="description" content="Your Hevy history laid out like a drill core. Every band is one exercise, in the order you logged it." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#tray">Skip to the core</a>
+    <header class="bar">
+      <a class="brand" href="/"><img src="/icon.svg" alt="" width="26" height="26" />Core Sample <span>for Hevy</span></a>
+      <div class="tools">
+        <button id="unit" type="button" class="quiet" aria-label="Weight unit">kg</button>
+        <button id="light" type="button" class="quiet icon-button" aria-label="Switch to ultraviolet light"></button>
+        <span id="who"></span>
+        <button id="connect" type="button" class="solid">Connect Hevy</button>
+      </div>
+    </header>
+
+    <p id="notice" class="notice" role="status" hidden></p>
+
+    <main>
+      <section class="lab" aria-labelledby="title">
+        <div class="lead">
+          <h1 id="title">Your lifting, laid end to end</h1>
+          <p id="lede">Each band is one exercise. The wider the band, the more working sets you logged.</p>
+        </div>
+        <div class="key">
+          <div id="chips" class="chips" role="group" aria-label="Follow one muscle group"></div>
+          <button id="poster" type="button" class="quiet with-icon">Save picture</button>
+        </div>
+        <p id="seam" class="seam" aria-live="polite"></p>
+        <div class="bench">
+          <div id="tray" class="tray" tabindex="0" role="slider" aria-label="Your sessions, oldest first. Use the arrow keys." aria-valuemin="1"></div>
+          <aside id="inspector" class="inspector" aria-label="Selected session"></aside>
+        </div>
+      </section>
+
+      <section id="layers-section">
+        <h2>Where your training changed</h2>
+        <p class="intro">The core is cut wherever your weekly sets or sessions shifted for three weeks or more. The newest layer is on top. It shows what changed, not why.</p>
+        <ol id="layers" class="layers"></ol>
+      </section>
+
+      <section id="ranges-section">
+        <h2>Exercises that came and went</h2>
+        <p class="intro">First to last appearance, with thicker marks in busier weeks. Tick the ones you miss to build a routine from the sets you last logged.</p>
+        <ul id="ranges" class="ranges"></ul>
+        <div id="comeback" class="comeback" hidden></div>
+      </section>
+
+      <section class="limits">
+        <h2>What a core cannot tell you</h2>
+        <dl>
+          <div><dt>How hard a set was</dt><dd>A heavy single and an easy set of 15 are both one set wide. Warm-up sets are left out.</dd></div>
+          <div><dt>Your true max</dt><dd>Bests are ranked by estimated one-rep max (Epley formula, sets of 1 to 10 reps). That is a guess, not a test.</dd></div>
+          <div><dt>What you did not log</dt><dd>An empty stretch can be a holiday, a lost phone or a gym you never recorded.</dd></div>
+        </dl>
+      </section>
+    </main>
+
+    <footer>
+      <p>An independent companion for Hevy. Not made, run or endorsed by Hevy.</p>
+      <nav aria-label="Footer"><a href="/privacy">Privacy</a></nav>
+    </footer>
+
+    <dialog id="ask" aria-labelledby="ask-title">
+      <h2 id="ask-title">Connect your Hevy account</h2>
+      <p>Core Sample draws your own history. Hevy will ask you to allow three things:</p>
+      <ul>
+        <li><strong>Read workouts</strong> to draw the core.</li>
+        <li><strong>Read exercises</strong> to know which muscle each one trains.</li>
+        <li><strong>Edit routines</strong> to save a comeback routine, only when you press the button.</li>
+      </ul>
+      <p>Your workouts go straight from Hevy to this browser tab and are gone when you close it. Our server only handles the sign-in.</p>
+      <div class="dialog-actions">
+        <a class="solid" href="/api/auth/login">Continue to Hevy</a>
+        <button type="button" class="quiet" id="ask-close">Not now</button>
+      </div>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
